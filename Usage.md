@@ -31,7 +31,7 @@ Create configuration file as per below commands:
 
 Note: For proxy:rewrite configuration option documentation, see Services section of this wiki.
 
-## 3. Build and Deploy application
+## 3. Build application
 
 First, you have to download & install Golang.
 
@@ -54,14 +54,6 @@ If you decide to edit the code, you can quickly test if it works without compili
 `go run ./cmd/stalkerhek/main.go -help`
 
 `go run ./cmd/stalkerhek/main.go -config stalkerhek.yml`
-
-Copy/paste file `stalkerhek.service` to `/etc/systemd/system/stalkerhek.service`
-
-Edit `/etc/systemd/system/stalkerhek.service` and replace `myuser` with your non-root user. Also change paths if necessary
-
-Execute `systemctl daemon-reload`
-
-Use `systemctl <enable/disable/start/stop> stalkerhek.service` to manage this service.
 
 ## 4. Using application
 ### HLS service
@@ -93,3 +85,9 @@ Note that this service is not appending, but replacing values on-the-fly. It mea
 **Instructions for OTT Navigator:** Stalker URL is - `http://<ipaddr>:8888/stalker_portal/c`. Add any fake username/password, any numbers/letters in device IDs, serial numbers etc. Restart and 🎉.
 
 **Instructions for STBEmu / STBEmuPro:** Stalker URL is - `http://<ipaddr>:8888/stalker_portal/c/`. Add any fake username/password, any numbers/letters in device IDs, serial numbers etc. Restart and 🎉.
+
+## 5. Installation guidelines
+1. Copy/paste file `stalkerhek.service` to `/etc/systemd/system/stalkerhek.service`
+1. Edit `/etc/systemd/system/stalkerhek.service` and replace `myuser` with your non-root user. Also change paths if necessary
+1. Execute `systemctl daemon-reload`
+1. Use `systemctl <enable/disable/start/stop> stalkerhek.service` to manage this service.
