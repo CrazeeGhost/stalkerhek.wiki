@@ -1,6 +1,6 @@
 ## What is Stalker middleware?
 
-Stalker middleware is a [free & open source IPTV/OTT Middleware in PHP/MYSQL](https://github.com/azhurb/stalker_portal) from the company Infomir. It supports authorization, IPTV, EPG, recordings of previous TV shows and VOD, making a nice all-in-one solution for IPTV providers. Using Stalker middleware one can provide Stalker portal which is used to access provider's contents.
+Stalker middleware is a free & [open source IPTV/OTT Middleware](https://github.com/azhurb/stalker_portal) in PHP/MYSQL from the company Infomir. It supports authorization, IPTV, EPG, recordings of previous TV shows and VOD, making a nice all-in-one solution for IPTV providers. Using Stalker middleware one can provide Stalker portal which is used to access provider's contents.
 
 ## What is Stalker portal?
 
