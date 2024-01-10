@@ -84,7 +84,7 @@ Note that this service is not appending, but replacing values on-the-fly. It mea
 
 **Instructions for OTT Navigator:** Stalker URL is - `http://<ipaddr>:8888/stalker_portal/c`. Add any fake username/password, any numbers/letters in device IDs, serial numbers etc. Restart and 🎉.
 
-**Instructions for STBEmu / STBEmuPro:** Stalker URL is - `http://<ipaddr>:8888/stalker_portal/c/`. Add any fake username/password, any numbers/letters in device IDs, serial numbers etc. Restart and 🎉.
+**Instructions for Mag Boxes / STBEmu / STBEmuPro:** Stalker URL is - `http://<ipaddr>:8888/stalker_portal/c/`. Add any fake username/password, any numbers/letters in device IDs, serial numbers etc. Restart and 🎉.
 
 ## 5. Installation guidelines
 1. Copy/paste file `stalkerhek.service` to `/etc/systemd/system/stalkerhek.service`
