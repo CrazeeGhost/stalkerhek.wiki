@@ -6,6 +6,7 @@ To extract all the authentication details, use wireshark to capture HTTP request
 
 You will need the following details extracted from the wireshark logs (see `stalkerhek.example.yml` file):
 
+* URL address/location: If the request URL is something like `http://domain.example.com/stalker_portal/server/load.php?...` then you will use  `http://domain.example.com/stalker_portal/server/load.php`. If the request URL is like `http://domain.example.com/portal.php?...`, then you will use  `http://domain.example.com/portal.php`.
 * model - from request headers
 * sn (serial number) - from URL
 * device_id - from URL
@@ -17,7 +18,7 @@ You will need the following details extracted from the wireshark logs (see `stal
 * timezone - from request headers
 * location (URL address) - from URL
 * token - from request headers, next to "Bearer ". Does not matter that much since stalker server should issue new token if provided is in use.
-* URL address/location: If the request URL is something like `http://domain.example.com/stalker_portal/server/load.php?...` then you will use  `http://domain.example.com/stalker_portal/server/load.php`. If the request URL is like `http://domain.example.com/portal.php?...`, then you will use  `http://domain.example.com/portal.php`.
+* enable_watchdog: Determines whether stalkerhek executes watchdog updates of it's own. Some devices (MAG boxes) and apps will issue watchdog updates of their own so this helps reduce redundant requests to your provider. It also reduces the run-time footprint of this application as it eliminates the need of the watchdog thread altogether. defaults to `false`
 
 All this info will be visible in the URLs or request headers (everything should exist in wireshark capture).
 
