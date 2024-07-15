@@ -18,7 +18,7 @@ You will need the following details extracted from the wireshark logs (see `stal
 * timezone - from request headers
 * location (URL address) - from URL
 * token - from request headers, next to "Bearer ". Does not matter that much since stalker server should issue new token if provided is in use.
-* enable_watchdog - Determines whether stalkerhek executes watchdog updates of it's own. Some devices (MAG boxes) and apps will issue watchdog updates of their own so this helps reduce redundant requests to your provider. It also reduces the run-time footprint of this application as it eliminates the need of the watchdog thread altogether. Defaults to `false`
+* watchdog - Determines whether stalkerhek executes watchdog updates of it's own and provides watchdog update interval in minutes. Some devices (MAG boxes) and apps will issue watchdog updates of their own so this helps reduce redundant requests to your provider. It also reduces the run-time footprint of this application as it eliminates the need of the watchdog thread altogether. Defaults to `0`
 * device_id_auth - Determines whether stalkerhek should attempt authroization via device IDs in case username and password and not provided. Defaults to `false`
 
 All this info will be visible in the URLs or request headers (everything should exist in wireshark capture).
